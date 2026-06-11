@@ -1,12 +1,12 @@
-import FecthData from "./components/FecthData"
-import Register from "./components/Register"
+
+import Toggle from "./components/Toggle"
 
 
 const App = () => {
   return (
     <>
-    <Register/>
-    <FecthData/>
+    
+    <Toggle/>
     </>
   )
 }
